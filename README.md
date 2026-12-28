@@ -1,6 +1,6 @@
 # 跨境多店铺（Amazon / TikTok Shop / Shopify）开店建档、代理绑定与防关联标准化 SOP
 
-面向同时运营多家跨境电商店铺（Amazon 北美/欧洲/日本站点、TikTok Shop 美区/英区/东南亚、Shopify 多独立站等）的卖家与运营团队，沉淀从「开店前首日建档」到「日常防关联、收款主控隔离与跨端核验」的标准化执行手册。
+面向同时运营多家跨境电商店铺（Amazon 北美/欧洲/日本站点、TikTok Shop 美区/英区/东南亚、Shopify 多独立站等）的卖家与运营团队，沉淀从「开店前首日建档」到「日常防关联、文件归档与权限隔离、收款主控分层」的标准化执行手册。
 
 - 实操界面示例默认基于 **指纹浏览器**（官网：[zwbrowser.com](https://zwbrowser.com)，覆盖 Windows / macOS / Android / iOS / 鸿蒙）。
 - 关联主库：如需查看自媒体矩阵防串号、客服排班交接、代理掉线应急与旧设备清退等通用实战笔记，可返回旗舰总库 **[zhiwenliulanqi/multi-account-playbooks](https://github.com/zhiwenliulanqi/multi-account-playbooks)**。
@@ -31,14 +31,14 @@
 | 序号 | 适用场景 | SOP 正文 |
 | --- | --- | --- |
 | 01 | 开店建档与首日防关联 | [跨境多店铺（Amazon / TikTok Shop / Shopify）开店建档、地区代理绑定与防关联首日标准化 SOP](docs/01-multi-region-store-onboarding-and-env-archive-sop.md) |
+| 02 | 下载归档与站点权限边界 | [跨境多店铺日常下载文件（对账单 / 报关单 / 退货凭证）与站点权限按环境隔离归档 SOP](docs/02-store-downloads-site-permissions-and-cookie-boundary-sop.md) |
 
 ---
 
 ## 后续计划更新的垂直 SOP
 
-- **02. Amazon 美区 / 欧区 / 日本站多站点语言、时区与防 WebRTC 泄漏对齐清单**
-- **03. Shopify 多独立站与广告像素（Meta / Google Ads）测试环境隔离指南**
-- **04. 旺季大促多店铺下载账单（结算单 / 报关单 / 发票）按环境隔离归档规范**
+- **03. Amazon 美区 / 欧区 / 日本站多站点语言、时区与防 WebRTC 泄漏对齐清单**
+- **04. Shopify 多独立站与广告像素（Meta / Google Ads）测试环境隔离指南**
 
 ---
 
