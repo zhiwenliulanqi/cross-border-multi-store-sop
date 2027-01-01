@@ -32,13 +32,14 @@
 | --- | --- | --- |
 | 01 | 开店建档与首日防关联 | [跨境多店铺（Amazon / TikTok Shop / Shopify）开店建档、地区代理绑定与防关联首日标准化 SOP](docs/01-multi-region-store-onboarding-and-env-archive-sop.md) |
 | 02 | 下载归档与站点权限边界 | [跨境多店铺日常下载文件（对账单 / 报关单 / 退货凭证）与站点权限按环境隔离归档 SOP](docs/02-store-downloads-site-permissions-and-cookie-boundary-sop.md) |
+| 03 | 跨年/大促后财务对账与客服并发 | [跨境多店铺跨年与大促后财务对账、发票报表与客服查单窗口防串档隔离 SOP](docs/03-post-holiday-finance-reconciliation-invoices-and-support-isolation-sop.md) |
 
 ---
 
 ## 后续计划更新的垂直 SOP
 
-- **03. Amazon 美区 / 欧区 / 日本站多站点语言、时区与防 WebRTC 泄漏对齐清单**
-- **04. Shopify 多独立站与广告像素（Meta / Google Ads）测试环境隔离指南**
+- **04. Amazon 美区 / 欧区 / 日本站多站点语言、时区与防 WebRTC 泄漏对齐清单**
+- **05. Shopify 多独立站与广告像素（Meta / Google Ads）测试环境隔离指南**
 
 ---
 
